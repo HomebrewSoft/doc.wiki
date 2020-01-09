@@ -14,3 +14,21 @@
 | *odoo-exec* | Sube el odoo | `odoo-exec [nombre_del_proyecto]` |
 | *odoo-restart* | Sube el odoo | `odoo-restart [nombre_del_proyecto]` |
 | *odoo-stop* | Sube el odoo | `odoo-stop [nombre_del_proyecto]` |
+
+## Tutorial creación de módulos
+
+## Tutorial creación de instancias
+
+### Instancias locales
+
+### Instancias remotas
+
+## Flujo de Proyecto
+
+### 1. Desarrollo
+### 2. Pruebas Unitarias
+### 3. Commit y Push
+
+## Estructura general de un proyecto
+
+## Errores comunes y sus soluciones
