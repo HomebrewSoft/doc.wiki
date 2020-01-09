@@ -6,14 +6,14 @@
 
 | Nombre | Descripción | Sintáxis |
 | :--- | :--- | :--- |
-| *odoo-up* | Sube el odoo | `odoo-up [nombre_del_proyecto]` |
-| *odoo-new* | Sube el odoo | `odoo-new [nombre_del_proyecto] [version_de_odoo]` |
-| *odoo-down* | Sube el odoo | `odoo-down [nombre_del_proyecto]` |
-| *odoo-rm* | Sube el odoo | `odoo-rm [nombre_del_proyecto]` |
-| *odoo-attach* | Sube el odoo | `odoo-attach [nombre_del_proyecto]` |
-| *odoo-exec* | Sube el odoo | `odoo-exec [nombre_del_proyecto]` |
-| *odoo-restart* | Sube el odoo | `odoo-restart [nombre_del_proyecto]` |
-| *odoo-stop* | Sube el odoo | `odoo-stop [nombre_del_proyecto]` |
+| *odoo-up* | Inicia los contenedores del proyecto y retorna la IP del contenedor web | `odoo-up [nombre_del_proyecto]` |
+| *odoo-new* | Crea una nueva carpeta para el proyecto y los contenedores necesarios | `odoo-new [nombre_del_proyecto] [version_de_odoo]` |
+| *odoo-down* | Detiene los contenedores y los elimina | `odoo-down [nombre_del_proyecto]` |
+| *odoo-rm* | Elimina los contenedores y la carpeta del proyecto | `odoo-rm [nombre_del_proyecto]` |
+| *odoo-attach* | Abre una terminal en el contenedor web del proyecto | `odoo-attach [nombre_del_proyecto]` |
+| *odoo-exec* | Ejecuta una instancia de odoo en el puerto 8070 en modo interactivo | `odoo-exec [nombre_del_proyecto]` |
+| *odoo-restart* | Ejecuta `odoo-stop` y `odoo-up` | `odoo-restart [nombre_del_proyecto]` |
+| *odoo-stop* | Detiene los contenedores web y database | `odoo-stop [nombre_del_proyecto]` |
 
 ## Tutorial creación de módulos
 
